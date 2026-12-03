@@ -713,7 +713,7 @@
     "eslint-plugin-astro": "3.2.3",
     "prettier": "3.10.1",
     "sharp": "0.35.6",
-    "stylelint": "18.1.0",
+    "stylelint": "18.2.0",
     "tailwindcss": "4.3.5",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
