@@ -440,6 +440,18 @@
     }
   },
   {
+    "slug": "active-group",
+    "name": "Active Group",
+    "file": "active-group.svg",
+    "surface": "unreleased",
+    "scale": 0.397,
+    "size": {
+      "width": 1635,
+      "height": 191
+    },
+    "source": "Header logo https://www.active-group.de/de/active-group-logo.svg; viewBox cropped to the drawn mark"
+  },
+  {
     "slug": "adesso",
     "name": "adesso",
     "file": "adesso.svg",
@@ -1014,6 +1026,18 @@
     }
   },
   {
+    "slug": "cto-academy",
+    "name": "CTO Academy",
+    "file": "cto-academy.svg",
+    "surface": "unreleased",
+    "scale": 0.62,
+    "size": {
+      "width": 1520,
+      "height": 557
+    },
+    "source": "Header logo https://website-assets.cto.academy/CTO-Academy-Logo.svg on https://cto.academy/; line converted to a path, viewBox cropped to the drawn mark"
+  },
+  {
     "slug": "cybus",
     "name": "Cybus",
     "file": "cybus.svg",
@@ -1377,6 +1401,18 @@
     }
   },
   {
+    "slug": "europython",
+    "name": "EuroPython",
+    "file": "europython.png",
+    "surface": "unreleased",
+    "scale": 0.938,
+    "size": {
+      "width": 600,
+      "height": 600
+    },
+    "source": "Header logo EPS-Logo-v3-600px-round-alpha-3.png of the EuroPython Society, https://www.europython-society.org/; trimmed to the drawn mark"
+  },
+  {
     "slug": "exotravel",
     "name": "exotravel",
     "file": "exotravel.png",
@@ -1465,6 +1501,18 @@
     }
   },
   {
+    "slug": "founda",
+    "name": "Founda Health",
+    "file": "founda.png",
+    "surface": "unreleased",
+    "scale": 0.618,
+    "size": {
+      "width": 1556,
+      "height": 492
+    },
+    "source": "Header logo 'Founda logo full white.png' on https://www.foundahealth.com/ with its white wordmark set to black; trimmed to the drawn mark"
+  },
+  {
     "slug": "freenet",
     "name": "freenet",
     "file": "freenet.svg",
@@ -1507,6 +1555,18 @@
       "width": 170,
       "height": 34
     }
+  },
+  {
+    "slug": "gebhardt",
+    "name": "GEBHARDT",
+    "file": "gebhardt.svg",
+    "surface": "unreleased",
+    "scale": 0.913,
+    "size": {
+      "width": 136,
+      "height": 118
+    },
+    "source": "Header logo on https://gebhardt-group.com/de/ (assets/images/k/Gebhardt Logo-9whw89e1z3vkppk.svg); viewBox cropped to the drawn mark"
   },
   {
     "slug": "gebit",
@@ -1595,6 +1655,18 @@
       "width": 2333,
       "height": 200
     }
+  },
+  {
+    "slug": "heapstack",
+    "name": "HeapStack",
+    "file": "heapstack.svg",
+    "surface": "unreleased",
+    "scale": 0.719,
+    "size": {
+      "width": 39,
+      "height": 20
+    },
+    "source": "Symbol hs-wordmark inlined in the header of https://heapstack.de/ with its white fill set to black; viewBox cropped to the drawn mark"
   },
   {
     "slug": "heise-conferences",
@@ -1861,6 +1933,30 @@
     }
   },
   {
+    "slug": "ki-park",
+    "name": "KI Park",
+    "file": "ki-park.png",
+    "surface": "unreleased",
+    "scale": 0.773,
+    "size": {
+      "width": 987,
+      "height": 396
+    },
+    "source": "Header logo https://kipark.de/wp-content/uploads/2023/08/KIPark-logo-gr-2.png with its white wordmark set to black; trimmed to the drawn mark"
+  },
+  {
+    "slug": "ki-verband",
+    "name": "KI Bundesverband",
+    "file": "ki-verband.png",
+    "surface": "unreleased",
+    "scale": 0.394,
+    "size": {
+      "width": 3794,
+      "height": 476
+    },
+    "source": "Header logo https://ki-verband.de/wp-content/uploads/2024/09/KIBV_Logo.png; trimmed to the drawn mark"
+  },
+  {
     "slug": "kienbaum",
     "name": "Kienbaum",
     "file": "kienbaum.svg",
@@ -1870,6 +1966,18 @@
       "width": 1821,
       "height": 522
     }
+  },
+  {
+    "slug": "kitman-labs",
+    "name": "Kitman Labs",
+    "file": "kitman-labs.svg",
+    "surface": "unreleased",
+    "scale": 0.379,
+    "size": {
+      "width": 266,
+      "height": 31
+    },
+    "source": "Header logo https://www.kitmanlabs.com/wp-content/uploads/2025/11/kitman-logo-rm.svg with its white fill set to black; viewBox cropped to the drawn mark"
   },
   {
     "slug": "kleinanzeigen",
@@ -2037,6 +2145,18 @@
     }
   },
   {
+    "slug": "mahlo",
+    "name": "Mahlo",
+    "file": "mahlo.svg",
+    "surface": "unreleased",
+    "scale": 0.593,
+    "size": {
+      "width": 142,
+      "height": 41
+    },
+    "source": "Header logo https://www.mahlo.com/fileadmin/template/images/logo.svg; viewBox cropped to the drawn mark"
+  },
+  {
     "slug": "make-ai-work",
     "name": "Make AI Work",
     "file": "make-ai-work.png",
@@ -2079,6 +2199,18 @@
       "width": 2234,
       "height": 448
     }
+  },
+  {
+    "slug": "mauve",
+    "name": "Mauve",
+    "file": "mauve.svg",
+    "surface": "unreleased",
+    "scale": 0.639,
+    "size": {
+      "width": 309,
+      "height": 61
+    },
+    "source": "Header logo https://www.mauve.de/documents/logo/mauve-svg_center_hell.svg with the wordmark's light inline override removed, so it takes the file's own #4090B9; viewBox cropped to the drawn mark"
   },
   {
     "slug": "medallia",
@@ -2257,6 +2389,19 @@
     }
   },
   {
+    "slug": "nordakademiker",
+    "name": "Nordakademiker",
+    "file": "nordakademiker.png",
+    "surface": "unreleased",
+    "scale": 0.441,
+    "size": {
+      "width": 999,
+      "height": 187
+    },
+    "ownTile": true,
+    "source": "Header logo https://nordakademiker.de/media/icons/logo_thumb.png, drawn on its own navy tile"
+  },
+  {
     "slug": "nordea",
     "name": "Nordea",
     "file": "nordea.svg",
@@ -2424,6 +2569,18 @@
     }
   },
   {
+    "slug": "pioneers-club",
+    "name": "Pioneers Club",
+    "file": "pioneers-club.png",
+    "surface": "unreleased",
+    "scale": 1,
+    "size": {
+      "width": 300,
+      "height": 202
+    },
+    "source": "Header logo https://pioneers.club/wp-content/uploads/2022/02/Logo-Pioneers-Club.png with its white set to black; trimmed to the drawn mark"
+  },
+  {
     "slug": "populix",
     "name": "Populix",
     "file": "populix.svg",
@@ -2444,6 +2601,18 @@
       "width": 2400,
       "height": 428
     }
+  },
+  {
+    "slug": "proservice-finteco",
+    "name": "ProService Finteco",
+    "file": "proservice-finteco.svg",
+    "surface": "unreleased",
+    "scale": 0.708,
+    "size": {
+      "width": 567,
+      "height": 140
+    },
+    "source": "https://psfinteco.com/wp-content/uploads/2020/05/logo_color.svg on https://psfinteco.com/pl/; viewBox cropped to the drawn mark"
   },
   {
     "slug": "psyprax",
@@ -2510,6 +2679,18 @@
       "width": 933,
       "height": 267
     }
+  },
+  {
+    "slug": "reed-online",
+    "name": "reed.co.uk",
+    "file": "reed-online.svg",
+    "surface": "unreleased",
+    "scale": 0.583,
+    "size": {
+      "width": 115,
+      "height": 30
+    },
+    "source": "Recruiter header logo inlined on https://www.reed.co.uk/recruiter, the Reed.co.uk wordmark kept and the Recruiter suffix removed; viewBox cropped to the drawn mark"
   },
   {
     "slug": "reservix",
@@ -2600,6 +2781,18 @@
     }
   },
   {
+    "slug": "sandsmedia",
+    "name": "S&S Media Group",
+    "file": "sandsmedia.png",
+    "surface": "unreleased",
+    "scale": 0.601,
+    "size": {
+      "width": 217,
+      "height": 68
+    },
+    "source": "Header logo https://sandsmedia.com/wp-content/uploads/2019/11/sands_logo.png; trimmed to the drawn mark"
+  },
+  {
     "slug": "scout24",
     "name": "Scout24",
     "file": "scout24.svg",
@@ -2655,6 +2848,18 @@
     }
   },
   {
+    "slug": "silpion",
+    "name": "Silpion",
+    "file": "silpion.png",
+    "surface": "unreleased",
+    "scale": 0.509,
+    "size": {
+      "width": 1000,
+      "height": 147
+    },
+    "source": "https://silpion.de/wp-content/uploads/2026/10/silpion-logo-wordmark-forest-green.png with its white ground turned transparent; trimmed to the drawn mark"
+  },
+  {
     "slug": "silverspin",
     "name": "Silverspin",
     "file": "silverspin.png",
@@ -2675,6 +2880,18 @@
       "width": 2400,
       "height": 984
     }
+  },
+  {
+    "slug": "skin-analytics",
+    "name": "Skin Analytics",
+    "file": "skin-analytics.svg",
+    "surface": "unreleased",
+    "scale": 0.824,
+    "size": {
+      "width": 120,
+      "height": 78
+    },
+    "source": "Header logo https://skin-analytics.com/wp-content/themes/skin-analytics-2026/assets/images/logos/logo.svg with its white fill set to black; viewBox cropped to the drawn mark"
   },
   {
     "slug": "skoda-auto",
@@ -3008,6 +3225,18 @@
     }
   },
   {
+    "slug": "vistra-ingenieure",
+    "name": "VISTRA Ingenieure",
+    "file": "vistra-ingenieure.png",
+    "surface": "unreleased",
+    "scale": 0.732,
+    "size": {
+      "width": 402,
+      "height": 200
+    },
+    "source": "Header logo on https://www.vistra-ing.de/ (static.wixstatic.com media 385b73_39cd2c33f4504274b5fb30d5f032de66~mv2.avif) with its white ground turned transparent; trimmed to the drawn mark"
+  },
+  {
     "slug": "visualmakers",
     "name": "VisualMakers",
     "file": "visualmakers.svg",
@@ -3149,6 +3378,18 @@
       "width": 500,
       "height": 208
     }
+  },
+  {
+    "slug": "wolters-kluwer",
+    "name": "Wolters Kluwer",
+    "file": "wolters-kluwer.svg",
+    "surface": "unreleased",
+    "scale": 0.515,
+    "size": {
+      "width": 214,
+      "height": 34
+    },
+    "source": "Header logo https://cdn.wolterskluwer.io/wk/jumpstart-v3-assets/0.x.x/logo/wk-logo-primary-pos-large.svg; viewBox cropped to the drawn mark"
   },
   {
     "slug": "wonderful",

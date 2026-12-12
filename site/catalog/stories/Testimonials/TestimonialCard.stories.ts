@@ -17,4 +17,3 @@ export const UnreleasedMark = quoteCard(
   "whose mark is unreleased",
   (t) => markOf(t)?.surface === "unreleased",
 );
-export const NoMark = quoteCard("without a mark", (t) => !markOf(t));
