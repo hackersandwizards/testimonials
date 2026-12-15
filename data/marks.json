@@ -198,6 +198,17 @@
     "source": "https://www1.eurogate.de/wp-content/themes/eurogate/img/logo.svg; viewBox cropped to the drawn mark"
   },
   {
+    "slug": "finnofleet",
+    "name": "FINNOFLEET",
+    "file": "finnofleet.svg",
+    "surface": "allowed",
+    "scale": 0.627,
+    "size": {
+      "width": 180,
+      "height": 46
+    }
+  },
+  {
     "slug": "bonprix",
     "name": "bonprix",
     "file": "bonprix.webp",
@@ -1465,17 +1476,6 @@
     "size": {
       "width": 998,
       "height": 201
-    }
-  },
-  {
-    "slug": "finnofleet",
-    "name": "FINNOFLEET",
-    "file": "finnofleet.svg",
-    "surface": "unreleased",
-    "scale": 0.627,
-    "size": {
-      "width": 180,
-      "height": 46
     }
   },
   {
