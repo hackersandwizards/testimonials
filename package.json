@@ -749,8 +749,8 @@
   "prettier": "@hackersandwizards/scaffolding/prettier",
   "overrides": {
     "katex": "0.19.1",
-    "minimatch": "11.0.10",
-    "qs": "6.17.1"
+    "minimatch": "11.0.13",
+    "qs": "6.17.2"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
