@@ -916,6 +916,17 @@
     }
   },
   {
+    "slug": "circeus",
+    "name": "Circeus",
+    "file": "circeus.svg",
+    "surface": "unreleased",
+    "scale": 0.487,
+    "size": {
+      "width": 151,
+      "height": 20
+    }
+  },
+  {
     "slug": "cloudpilots",
     "name": "CLOUDPILOTS",
     "file": "cloudpilots.svg",
@@ -1699,6 +1710,17 @@
     "size": {
       "width": 210,
       "height": 68
+    }
+  },
+  {
+    "slug": "henke-it-consulting",
+    "name": "HENKE IT-Consulting",
+    "file": "henke-it-consulting.png",
+    "surface": "unreleased",
+    "scale": 0.739,
+    "size": {
+      "width": 691,
+      "height": 249
     }
   },
   {
@@ -2968,6 +2990,17 @@
     "size": {
       "width": 431,
       "height": 102
+    }
+  },
+  {
+    "slug": "star-finanz",
+    "name": "Star Finanz",
+    "file": "star-finanz.svg",
+    "surface": "unreleased",
+    "scale": 0.76,
+    "size": {
+      "width": 186,
+      "height": 55
     }
   },
   {
