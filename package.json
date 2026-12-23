@@ -754,6 +754,7 @@
   },
   "prettier": "@hackersandwizards/scaffolding/prettier",
   "overrides": {
+    "domutils": "4.1.2",
     "katex": "0.19.1",
     "minimatch": "11.0.13",
     "qs": "6.17.2"
